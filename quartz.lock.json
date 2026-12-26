@@ -80,7 +80,7 @@
         "name": "course-meta"
       },
       "resolved": "https://github.com/Cresh-dev/quartz-cresh-theme.git",
-      "commit": "8d62e4707ab26433ba37f4c1e11cfd8fb983d79c",
+      "commit": "57d9eef16382c742eb7483b20642d1e9c9944da0",
       "subdir": "course-meta",
       "installedAt": "2026-11-20T18:50:35.264Z"
     },
@@ -151,7 +151,7 @@
         "name": "footer"
       },
       "resolved": "https://github.com/Cresh-dev/quartz-cresh-theme.git",
-      "commit": "8d62e4707ab26433ba37f4c1e11cfd8fb983d79c",
+      "commit": "57d9eef16382c742eb7483b20642d1e9c9944da0",
       "subdir": "footer",
       "installedAt": "2026-11-20T18:50:35.363Z"
     },
@@ -246,7 +246,7 @@
         "name": "site-header"
       },
       "resolved": "https://github.com/Cresh-dev/quartz-cresh-theme.git",
-      "commit": "8d62e4707ab26433ba37f4c1e11cfd8fb983d79c",
+      "commit": "57d9eef16382c742eb7483b20642d1e9c9944da0",
       "subdir": "site-header",
       "installedAt": "2026-11-20T18:50:35.353Z"
     },
